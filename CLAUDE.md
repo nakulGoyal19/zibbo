@@ -73,7 +73,8 @@ zibbo/
 │   ├── zibbo-logo.jpeg        # Brand logo
 │   ├── favicon-32.png         # Browser tab icon 32x32
 │   ├── favicon-16.png         # Browser tab icon 16x16
-│   └── apple-touch-icon.png   # iOS home screen icon 180x180
+│   ├── apple-touch-icon.png   # iOS home screen icon 180x180
+│   └── amazon-button.png      # "Buy now on Amazon" button image (320x80 @2x)
 ├── sitemap.xml                # Sitemap for Google Search Console
 ├── robots.txt                 # Crawler directives + sitemap reference
 ├── .gitignore
@@ -93,26 +94,22 @@ Each product folder follows this structure:
 ### index.html (Main Page)
 
 0. **Offer Bar** — Fixed top banner for time-limited offers (e.g. Diwali 10% OFF). Auto-hides after expiry date via JS date check. All offer elements use `.diwali-offer` class and `style="display:none"` default, JS reveals them if `new Date() < offerEnd`.
-1. **Navbar** — Fixed top (shifts down 28px when offer bar active), logo + links (About, Products dropdown [Flavoured Makhana, Flavoured 250g Family Pack, Plain Makhana, Custom Gift Hampers], Why Makhana, Contact) + "Shop Now" button, mobile hamburger with same links expanded
+1. **Navbar** — Fixed top (shifts down 28px when offer bar active), logo + links (About, Products dropdown [Flavoured 250g Family Pack, Plain Makhana, Flavoured Box Packs, Custom Gift Hampers], Why Makhana, Contact) + "Shop Now" button, mobile hamburger with same links expanded
 2. **Hero** — Diwali badge (or "Now Available" when no offer), keyword-rich H1 "Premium Makhana Delivered to You", subtitle with pricing, two CTAs ("Shop Now" primary, "WhatsApp" secondary), coupon code text, auto-rotating image carousel (all 4 pack images, 3s interval, click adds product to cart & scrolls to card)
-3. **Products** — 4 product cards in 4-column portrait grid (2-col tablet, 1-col mobile) with:
-   - Single full-width front image, lightbox gallery on click, badges, tags
-   - Description hidden on desktop for compact cards, visible on mobile
-   - Pricing (MRP strikethrough + selling price + discount badge)
-   - "Add to Cart" button → transforms to qty picker (−/+) on click
-   - Max 100 per product
-4. **Flavoured Makhana — 250g Family Pouches** — 9 flavoured makhana in 250g zip-lock pouches (Peri Peri, Cream & Onion, Cheddar Cheese, Tangy Tomato, Minty Pudina, Himalayan Salt, Magic Masala, Smokey Barbeque, Lemon Chilli)
-5. **Custom Gift Hampers** — 4-image gallery (2x2 grid, clickable lightbox), 4 feature cards (Your Mix, Natural Jute Bag, Your Logo, Bulk Orders), WhatsApp CTA (+91 97814 04190) + Email CTA for enquiries
-6. **WhatsApp CTA Banner** — Secondary option for bulk/wholesale/gift hamper orders
-7. **Reviews** — 4.9/5 rating badge, 3 customer review cards with order badges
-8. **About** — 3 cards: Our Story, Our Mission, Made in India
-9. **Why Zibbo** — 4 pillar cards with numbered headers and top-border hover effect
-10. **FAQ** — 8 expandable accordion questions including gift hamper FAQs (also in JSON-LD FAQPage schema for Google)
-10. **Contact** — 3 cards: WhatsApp (link), Email (link), Instagram (link)
-11. **Footer** — Centered stacked layout: logo, nav links, policy links, social icons, FSSAI + GSTIN + address
-12. **Sticky Cart Bar** — Fixed bottom, appears when items added, shows item count + subtotal + shipping + offer tag + Checkout button
-13. **Checkout Modal** — Order summary → offer reminder with coupon code → address form (name, phone, email optional, address, city, state, pincode) → delivery estimate (3-7 days) → Cashfree payment → success/failure screen
-14. **Floating WhatsApp button** — Fixed bottom-right, smaller on mobile, shifts up when cart bar visible
+3. **Flavoured Makhana — 250g Family Pack** — 9 flavoured makhana in 250g zip-lock pouches. 3 new flavours (Magic Masala, Smokey Barbeque, Lemon Chilli) shown first with gold "New" highlight, then 6 original flavours. Each has "Add to Cart" + "Buy now on Amazon" image button (orange pill, links to individual Amazon product page)
+4. **Plain Makhana** — 4 product cards (Mini 100g, Gold 250g, Handle 250g, Premium 250g). Each has "Add to Cart" + "Buy now on Amazon" image button
+5. **Flavoured Makhana — Box Packs** — 6 flavours (60-77g box packs). No "Add to Cart" — only "Buy on WhatsApp" button (green, links to WhatsApp with product name)
+6. **Custom Gift Hampers** — 4-image gallery (2x2 grid, clickable lightbox), 4 feature cards (Your Mix, Natural Jute Bag, Your Logo, Bulk Orders), WhatsApp CTA (+91 97814 04190) + Email CTA for enquiries
+7. **WhatsApp CTA Banner** — Secondary option for bulk/wholesale/gift hamper orders
+8. **Reviews** — 4.9/5 rating badge, 3 customer review cards with order badges
+9. **About** — 3 cards: Our Story, Our Mission, Made in India
+10. **Why Zibbo** — 4 pillar cards with numbered headers and top-border hover effect
+11. **FAQ** — 8 expandable accordion questions including gift hamper FAQs (also in JSON-LD FAQPage schema for Google)
+12. **Contact** — 3 cards: WhatsApp (link), Email (link), Instagram (link)
+13. **Footer** — Centered stacked layout: logo, nav links, policy links, social icons, FSSAI + GSTIN + address
+14. **Sticky Cart Bar** — Fixed bottom, appears when items added, shows item count + subtotal + shipping + offer tag + Checkout button
+15. **Checkout Modal** — Order summary → offer reminder with coupon code → address form (name, phone, email optional, address, city, state, pincode) → delivery estimate (3-7 days) → Cashfree payment → success/failure screen
+16. **Floating WhatsApp button** — Fixed bottom-right, smaller on mobile, shifts up when cart bar visible
 
 ### why-makhana.html (SEO Content)
 
@@ -120,7 +117,7 @@ Each product folder follows this structure:
 - Nutrition facts per 100g (styled table)
 - 8 health benefit cards
 - Makhana vs Chips vs Popcorn vs Almonds comparison table
-- Flavoured Makhana — all 9 flavours now available (box packs + 250g pouches)
+- Flavoured Makhana — all 9 flavours now available (250g family pouches & box packs, also on Amazon)
 - Shop CTA
 
 ### Policy Pages (terms, privacy, refund-policy, shipping-policy)
@@ -131,27 +128,7 @@ Each product folder follows this structure:
 
 ## Products (SKUs)
 
-### Plain Makhana
-
-| Pack | Name | Format | Weight | MRP | Selling | Grade |
-|------|------|--------|--------|-----|---------|-------|
-| Red Mini | Makhana Mini Pack | Zip-lock standup pouch | 100g | ₹299 | ₹149 | Regular |
-| Gold | Gold Makhana | Zip-lock standup pouch | 250g | ₹699 | ₹349 | Jumbo, handpicked |
-| Red Handle | Makhana Handle Pack | Handle packet | 250g | ₹600 | ₹299 | Regular |
-| Premium | Premium Makhana | Zip-lock standup pouch | 250g | ₹899 | ₹399 | Largest, most premium, handpicked |
-
-### Flavoured Makhana — Box Packs (60-77g)
-
-| Flavour | SKU ID | Format | Weight | MRP | Selling |
-|---------|--------|--------|--------|-----|---------|
-| Peri Peri | peri-peri-70g | Box pack | 60-77g | ₹299 | ₹189 |
-| Cream & Onion | cream-onion-70g | Box pack | 60-77g | ₹299 | ₹189 |
-| Cheddar Cheese | cheddar-cheese-70g | Box pack | 60-77g | ₹299 | ₹189 |
-| Tangy Tomato | tangy-tomato-70g | Box pack | 60-77g | ₹299 | ₹189 |
-| Minty Pudina | minty-pudina-70g | Box pack | 60-77g | ₹299 | ₹189 |
-| Himalayan Salt | himalayan-salt-70g | Box pack | 60-77g | ₹299 | ₹189 |
-
-### Flavoured Makhana — 250g Family Pouches
+### Flavoured Makhana — 250g Family Pouches (shown first on site)
 
 | Flavour | SKU ID | Format | Weight | MRP | Selling |
 |---------|--------|--------|--------|-----|---------|
@@ -164,6 +141,36 @@ Each product folder follows this structure:
 | Magic Masala | magic-masala-250g | Zip-lock standup pouch | 250g | ₹649 | ₹299 |
 | Smokey Barbeque | smokey-barbeque-250g | Zip-lock standup pouch | 250g | ₹649 | ₹299 |
 | Lemon Chilli | lemon-chilli-250g | Zip-lock standup pouch | 250g | ₹649 | ₹299 |
+
+All 250g pouches have "Add to Cart" + "Buy on Amazon" buttons.
+
+### Plain Makhana
+
+| Pack | Name | Format | Weight | MRP | Selling | Grade |
+|------|------|--------|--------|-----|---------|-------|
+| Red Mini | Makhana Mini Pack | Zip-lock standup pouch | 100g | ₹299 | ₹149 | Regular |
+| Gold | Gold Makhana | Zip-lock standup pouch | 250g | ₹699 | ₹349 | Jumbo, handpicked |
+| Red Handle | Makhana Handle Pack | Handle packet | 250g | ₹600 | ₹299 | Regular |
+| Premium | Premium Makhana | Zip-lock standup pouch | 250g | ₹899 | ₹399 | Largest, most premium, handpicked |
+
+All plain makhana have "Add to Cart" + "Buy on Amazon" buttons.
+
+### Flavoured Makhana — Box Packs (60-77g, WhatsApp-only buy)
+
+| Flavour | SKU ID | Format | Weight | MRP | Selling |
+|---------|--------|--------|--------|-----|---------|
+| Peri Peri | peri-peri-70g | Box pack | 60-77g | ₹299 | ₹189 |
+| Cream & Onion | cream-onion-70g | Box pack | 60-77g | ₹299 | ₹189 |
+| Cheddar Cheese | cheddar-cheese-70g | Box pack | 60-77g | ₹299 | ₹189 |
+| Tangy Tomato | tangy-tomato-70g | Box pack | 60-77g | ₹299 | ₹189 |
+| Minty Pudina | minty-pudina-70g | Box pack | 60-77g | ₹299 | ₹189 |
+| Himalayan Salt | himalayan-salt-70g | Box pack | 60-77g | ₹299 | ₹189 |
+
+Box packs have "Buy on WhatsApp" button only — no Add to Cart or online checkout.
+
+### Amazon Product Links
+
+All 250g pouches and plain makhana are available on Amazon with individual product pages.
 
 ### Custom Gift Hampers (Enquiry-based, not online checkout)
 
@@ -237,7 +244,9 @@ Each product folder follows this structure:
 - Hero image carousel (all 4 pack images, 3s auto-rotate, crossfade, click to add & scroll)
 - Product image lightbox with keyboard/touch/swipe navigation
 - 4-column portrait product grid (2-col tablet, 1-col mobile)
-- Add to Cart → qty picker transformation
+- Add to Cart → qty picker transformation (250g pouches + plain makhana)
+- "Buy now on Amazon" image button (orange pill, `assets/images/amazon-button.png`) on 250g pouches + plain makhana (links to individual Amazon product pages)
+- "Buy on WhatsApp" green button on box packs (no online checkout for box packs)
 - Sticky cart bar with live totals, shipping calculation, and offer tag
 - Checkout modal with offer reminder, address form + Cashfree payment
 - Customer reviews section with rating badge

@@ -1948,6 +1948,63 @@ h1, h2, h3, h4 {
     margin-top: 48px;
 }
 
+/* --- Amazon Image Button --- */
+.btn-amazon-img {
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 50px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.btn-amazon-img img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.btn-amazon-img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 153, 0, 0.35);
+}
+
+/* --- WhatsApp Buy Button (box packs) --- */
+.btn-whatsapp-buy {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #25D366;
+    color: white;
+    border-color: #25D366;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-whatsapp-buy:hover {
+    background: #1ebe5d;
+    border-color: #1ebe5d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    color: white;
+}
+
+.btn-whatsapp-buy svg {
+    flex-shrink: 0;
+}
+
+/* --- Product Actions layout with multiple buttons --- */
+.product-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+}
+
 
 /* --- Product Info Icon & Tooltip (hover-based) --- */
 .product-info-wrap {
@@ -2262,12 +2319,6 @@ h1, h2, h3, h4 {
 }
 
 /* --- Add to Cart & Quantity Picker --- */
-.product-actions {
-    display: flex;
-    align-items: center;
-    position: relative;
-    z-index: 2;
-}
 
 .add-to-cart-btn {
     white-space: nowrap;
@@ -2802,6 +2853,15 @@ h1, h2, h3, h4 {
     }
 
     .products-grid .add-to-cart-btn {
+        padding: 7px 12px;
+        font-size: 0.75rem;
+    }
+
+    .products-grid .btn-amazon-img img {
+        height: 30px;
+    }
+
+    .products-grid .btn-whatsapp-buy {
         width: 100%;
         padding: 7px 12px;
         font-size: 0.75rem;

@@ -290,11 +290,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Qty Picker Logic ---
     getProductCards().forEach(card => {
         const id = card.dataset.productId;
+        const addBtn = card.querySelector('.add-to-cart-btn');
+
+        // Skip cards without Add to Cart (e.g. box packs with WhatsApp-only buy)
+        if (!addBtn) return;
+
         const qtyValue = card.querySelector('.qty-value');
         const qtyMinus = card.querySelector('.qty-minus');
         const qtyPlus = card.querySelector('.qty-plus');
         const qtyPicker = card.querySelector('.qty-picker');
-        const addBtn = card.querySelector('.add-to-cart-btn');
 
         cart[id] = 0;
 
@@ -462,10 +466,14 @@ document.addEventListener('DOMContentLoaded', () => {
         // Reset cart
         Object.keys(cart).forEach(id => { cart[id] = 0; });
         getProductCards().forEach(card => {
-            card.querySelector('.qty-value').textContent = '0';
-            card.querySelector('.qty-picker').style.display = 'none';
-            card.querySelector('.qty-picker').classList.remove('has-items');
-            card.querySelector('.add-to-cart-btn').style.display = '';
+            const qv = card.querySelector('.qty-value');
+            const qp = card.querySelector('.qty-picker');
+            const ab = card.querySelector('.add-to-cart-btn');
+            if (!qv || !qp || !ab) return;
+            qv.textContent = '0';
+            qp.style.display = 'none';
+            qp.classList.remove('has-items');
+            ab.style.display = '';
         });
         updateCartBar();
         closeCheckout();
@@ -553,10 +561,14 @@ document.addEventListener('DOMContentLoaded', () => {
             // Reset cart
             Object.keys(cart).forEach(id => { cart[id] = 0; });
             getProductCards().forEach(card => {
-                card.querySelector('.qty-value').textContent = '0';
-                card.querySelector('.qty-picker').style.display = 'none';
-                card.querySelector('.qty-picker').classList.remove('has-items');
-                card.querySelector('.add-to-cart-btn').style.display = '';
+                const qv = card.querySelector('.qty-value');
+                const qp = card.querySelector('.qty-picker');
+                const ab = card.querySelector('.add-to-cart-btn');
+                if (!qv || !qp || !ab) return;
+                qv.textContent = '0';
+                qp.style.display = 'none';
+                qp.classList.remove('has-items');
+                ab.style.display = '';
             });
             updateCartBar();
 
