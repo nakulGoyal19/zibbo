@@ -3182,7 +3182,6 @@ h1, h2, h3, h4 {
     cursor: pointer;
     position: relative;
     max-width: 420px;
-    background: var(--green-bg);
 }
 
 .product-page-image .product-card-img img {
@@ -3191,9 +3190,34 @@ h1, h2, h3, h4 {
     display: block;
 }
 
+/* Flavoured 250g pouch pages — product image 20% bigger */
+.product-page-image--pouch .product-card-img img {
+    transform: scale(1.2);
+}
+
+/* Flavoured box pack pages — product image 10% bigger */
+.product-page-image--box .product-card-img img {
+    transform: scale(1.1);
+}
+
 .product-page-details h1 {
     color: var(--text-dark);
     line-height: 1.3;
+}
+
+.product-page-details .product-card-tags {
+    min-height: auto;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.product-page-details .product-card-tags li {
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border-radius: 50px;
+    background: var(--green-pale);
+    color: var(--green-mid);
+    border: 1px solid var(--green-pale);
 }
 
 .product-page-details .product-card {
@@ -3241,7 +3265,8 @@ h1, h2, h3, h4 {
 .related-product-card img {
     width: 100%;
     aspect-ratio: 1;
-    object-fit: cover;
+    object-fit: contain;
+    padding: 12px;
 }
 
 .related-product-card h3 {
