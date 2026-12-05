@@ -255,8 +255,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const SHIPPING_CHARGE = 50;
     const MAX_QTY = 100;
 
-    // Cart state: { productId: qty }
+    // Cart state: { productId: qty } — persisted in localStorage
     const cart = {};
+
+    function saveCart() {
+        try { localStorage.setItem('zibbo_cart', JSON.stringify(cart)); } catch(e) {}
+    }
+
+    function loadCart() {
+        try {
+            const saved = JSON.parse(localStorage.getItem('zibbo_cart'));
+            if (saved && typeof saved === 'object') {
+                Object.assign(cart, saved);
+            }
+        } catch(e) {}
+    }
+
+    loadCart();
 
     // DOM refs
     const cartBar = document.getElementById('cart-bar');
@@ -300,7 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const qtyPlus = card.querySelector('.qty-plus');
         const qtyPicker = card.querySelector('.qty-picker');
 
-        cart[id] = 0;
+        if (!cart[id]) cart[id] = 0;
 
         function syncUI() {
             qtyValue.textContent = cart[id];
@@ -319,6 +334,7 @@ document.addEventListener('DOMContentLoaded', () => {
         addBtn.addEventListener('click', (e) => {
             e.stopPropagation();
             cart[id] = 1;
+            saveCart();
             syncUI();
         });
 
@@ -326,6 +342,7 @@ document.addEventListener('DOMContentLoaded', () => {
             e.stopPropagation();
             if (cart[id] < MAX_QTY) {
                 cart[id]++;
+                saveCart();
                 syncUI();
             }
         });
@@ -334,9 +351,13 @@ document.addEventListener('DOMContentLoaded', () => {
             e.stopPropagation();
             if (cart[id] > 0) {
                 cart[id]--;
+                saveCart();
                 syncUI();
             }
         });
+
+        // Restore UI from loaded cart
+        syncUI();
     });
 
     function getCartItems() {
@@ -465,6 +486,7 @@ document.addEventListener('DOMContentLoaded', () => {
     doneBtn.addEventListener('click', () => {
         // Reset cart
         Object.keys(cart).forEach(id => { cart[id] = 0; });
+        saveCart();
         getProductCards().forEach(card => {
             const qv = card.querySelector('.qty-value');
             const qp = card.querySelector('.qty-picker');
@@ -560,6 +582,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (paymentStatus === 'success') {
             // Reset cart
             Object.keys(cart).forEach(id => { cart[id] = 0; });
+            saveCart();
             getProductCards().forEach(card => {
                 const qv = card.querySelector('.qty-value');
                 const qp = card.querySelector('.qty-picker');
