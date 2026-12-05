@@ -88,7 +88,7 @@ module.exports = async (req, res) => {
         ...(customer.email && { customer_email: customer.email }),
       },
       order_meta: {
-        return_url: `${req.headers.origin || 'https://zibbofoods.com'}/api/verify-payment?order_id={order_id}`,
+        return_url: `${req.headers.origin || 'https://www.zibbofoods.com'}/api/verify-payment?order_id={order_id}`,
       },
       order_note: `${orderItems.map(i => `${i.name} x${i.qty}`).join(', ')} | ${customer.address}, ${customer.city}, ${customer.state} - ${customer.pincode}`,
       order_tags: {

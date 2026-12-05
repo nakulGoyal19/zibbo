@@ -15,7 +15,7 @@ Wholesale / bulk pricing available — contact us on WhatsApp.
 
 ## Links
 
-- Website: [zibbofoods.com](https://zibbofoods.com)
+- Website: [zibbofoods.com](https://www.zibbofoods.com)
 - Instagram: [@zibbofoods](https://instagram.com/zibbofoods)
 - Email: zibbofoods@gmail.com
 - WhatsApp: [+91 94642 68002](https://wa.me/919464268002)
