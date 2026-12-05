@@ -258,8 +258,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Cart state: { productId: qty } — persisted in localStorage
     const cart = {};
 
+    // cartMeta stores { id: { name, price } } so items from other pages can be shown
+    const cartMeta = {};
+
     function saveCart() {
-        try { localStorage.setItem('zibbo_cart', JSON.stringify(cart)); } catch(e) {}
+        try {
+            localStorage.setItem('zibbo_cart', JSON.stringify(cart));
+            localStorage.setItem('zibbo_cart_meta', JSON.stringify(cartMeta));
+        } catch(e) {}
     }
 
     function loadCart() {
@@ -267,6 +273,10 @@ document.addEventListener('DOMContentLoaded', () => {
             const saved = JSON.parse(localStorage.getItem('zibbo_cart'));
             if (saved && typeof saved === 'object') {
                 Object.assign(cart, saved);
+            }
+            const meta = JSON.parse(localStorage.getItem('zibbo_cart_meta'));
+            if (meta && typeof meta === 'object') {
+                Object.assign(cartMeta, meta);
             }
         } catch(e) {}
     }
@@ -317,6 +327,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (!cart[id]) cart[id] = 0;
 
+        // Store product meta so other pages can reference it
+        cartMeta[id] = {
+            name: card.dataset.productName,
+            price: parseInt(card.dataset.productPrice, 10),
+        };
+        saveCart();
+
         function syncUI() {
             qtyValue.textContent = cart[id];
             if (cart[id] > 0) {
@@ -362,15 +379,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function getCartItems() {
         const items = [];
+        const seen = {};
+        // First, get items from DOM product cards on this page
         getProductCards().forEach(card => {
             const id = card.dataset.productId;
             const qty = cart[id] || 0;
+            seen[id] = true;
             if (qty > 0) {
                 items.push({
                     id,
                     name: card.dataset.productName,
                     price: parseInt(card.dataset.productPrice, 10),
                     qty,
+                });
+            }
+        });
+        // Then, include items from other pages via cartMeta
+        Object.keys(cart).forEach(id => {
+            if (seen[id] || !cart[id] || cart[id] <= 0) return;
+            const meta = cartMeta[id];
+            if (meta) {
+                items.push({
+                    id,
+                    name: meta.name,
+                    price: meta.price,
+                    qty: cart[id],
                 });
             }
         });
