@@ -3158,3 +3158,100 @@ h1, h2, h3, h4 {
         font-size: 1rem;
     }
 }
+
+/* --- Product Page Layout --- */
+.product-page-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+    margin-bottom: 20px;
+}
+
+.product-page-image .product-card-img {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+}
+
+.product-page-image .product-card-img img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+}
+
+.product-page-details h1 {
+    color: var(--text-dark);
+    line-height: 1.3;
+}
+
+/* Related product cards */
+.related-product-card {
+    display: block;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: all var(--transition);
+    text-align: center;
+    padding-bottom: 16px;
+}
+
+.related-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.related-product-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.related-product-card h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 12px 12px 4px;
+    color: var(--text-dark);
+}
+
+.related-product-card .product-card-sub {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin: 0 12px 8px;
+}
+
+.related-product-card .product-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--green-mid);
+}
+
+/* Gift hamper product page */
+.gift-hamper-page-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.gift-hamper-page-gallery img {
+    width: 100%;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .product-page-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .product-page-image .product-card-img img {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .gift-hamper-page-gallery {
+        grid-template-columns: 1fr;
+    }
+}
