@@ -40,24 +40,70 @@
         "name": "Zibbo Makhana Handle Pack",
         "description": "Our everyday makhana — light, crunchy and wholesome. The perfect guilt-free snack for any time of day. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/red-handle/1-front.png",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "handle-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/makhana-handle-pack/",
-            "priceCurrency": "INR",
-            "price": "299",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/makhana-handle-pack/",
+                "priceCurrency": "INR",
+                "price": "299",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,70 @@
                                 <a href="https://link.amazon/B0fRdg3M7" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Product</h2>
+                    <p>The Zibbo Makhana Handle Pack is your everyday makhana — a generous 250g of premium fox nuts in a convenient handle packet that's easy to carry, share, and store. The built-in carry handle makes it perfect for picking up on a grocery run, gifting to friends and family during festivals, or simply keeping handy in the kitchen for daily snacking.</p>
+                    <p>At ₹299 for 250g, this is our most affordable 250g option, making it the smart choice for families who go through makhana regularly. Whether you roast it with ghee for a warm evening snack, fry it with spices for a crunchy namkeen, or simply munch on it plain while watching TV, the Handle Pack gives you great value without compromising on quality.</p>
+                    <p>Like every Zibbo plain makhana product, the Handle Pack contains just one ingredient: 100% roasted fox nuts. No oil, no salt, no preservatives, no flavouring. Regular grade makhana, carefully sourced, hygienically packed, and ready to enjoy however you like.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts) — 100%</li>
+                    </ul>
+                    <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">Single ingredient. No oil, no salt, no preservatives, no additives. Just pure roasted makhana.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>347 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.7g</td></tr>
+                            <tr><td>Total Fat</td><td>0.1g</td></tr>
+                            <tr><td>Carbohydrates</td><td>76.9g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>14.7g</td></tr>
+                            <tr><td>Sodium</td><td>0mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Great Value</h3>
+                            <p>At ₹299 for 250g, this is the most affordable way to enjoy premium makhana. Perfect for families and regular makhana lovers who want quality without the premium price tag.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Convenient Handle</h3>
+                            <p>The built-in carry handle makes this pack easy to grab on the go, hand to a friend, or hang in the kitchen. No bag needed — just pick up and carry.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Plant-Based Protein</h3>
+                            <p>With 9.7g of protein per 100g, makhana is a wholesome plant-based protein source. Ideal for vegetarians, fasting days, and health-conscious snacking.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Rich in Fibre</h3>
+                            <p>14.7g of dietary fibre per 100g keeps you full and supports healthy digestion. A far better choice than chips, biscuits, or fried snacks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Enjoy plain as a light, crunchy everyday snack — perfect with chai or coffee</li>
+                            <li>Roast in ghee with salt and black pepper for a simple, satisfying treat</li>
+                            <li>Toss into sabzis and gravies for added texture and nutrition</li>
+                            <li>Crush and use as a coating for cutlets or as a topping for salads and chaat</li>
+                            <li>Gift during festivals — the handle pack makes a neat, presentable gift on its own</li>
+                            <li>Store in a cool, dry place. Keep the pack sealed when not in use to maintain crunch</li>
+                        </ul>
                     </div>
                 </div>
             </div>

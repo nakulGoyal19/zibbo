@@ -40,19 +40,70 @@
         "name": "Zibbo Tangy Tomato Makhana Box",
         "description": "Tangy tomato flavoured roasted makhana. Zesty, tangy, and full of flavour. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/tangy-tomato/1-front.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "tangy-tomato-70g",
-        "weight": "60-77g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 70,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-box/",
-            "priceCurrency": "INR",
-            "price": "299",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-box/",
+                "priceCurrency": "INR",
+                "price": "299",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
+        },
+        "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -134,6 +185,62 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>Zibbo Tangy Tomato Makhana captures the bright, zesty spirit of ripe tomatoes in every crunchy fox nut. The seasoning balances tangy tomato powder with a subtle sweetness and a gentle chilli warmth, creating a layered flavour that is both refreshing and addictive. If you enjoy the tang of tomato soup or the zing of ketchup-flavoured snacks, this makhana delivers that same excitement in a far healthier package.</p>
+                    <p>The box pack format makes this a perfect impulse pick-up or trial size. Grab one to discover a new flavour without any commitment, add a few to a party platter alongside other Zibbo flavours, or keep a stack at your desk for those mid-afternoon munchies. The compact, sturdy box travels well and keeps your makhana fresh and crisp wherever you go.</p>
+                    <p>Tangy tomato is a flavour that appeals across all ages, from children who love its playful tang to adults who appreciate its sophisticated balance. It is roasted to perfection, protein-rich, and free from artificial preservatives. Once you have tasted the tang, the 250g family pouch will be calling your name.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Tomato Seasoning</li>
+                        <li>Tomato Powder</li>
+                        <li>Salt</li>
+                        <li>Sugar</li>
+                        <li>Citric Acid</li>
+                        <li>Chilli Powder</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>410 kcal</td></tr>
+                            <tr><td>Protein</td><td>9 g</td></tr>
+                            <tr><td>Total Fat</td><td>16 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>57 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>4.2 g</td></tr>
+                            <tr><td>Sodium</td><td>540 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card"><h3>High in Fibre</h3><p>With 4.2g of dietary fibre per 100g, this snack supports healthy digestion and keeps you feeling satisfied longer.</p></div>
+                        <div class="benefit-card"><h3>Low in Sodium</h3><p>Contains less sodium than most packaged chips and namkeens, making it a smarter pick for everyday snacking.</p></div>
+                        <div class="benefit-card"><h3>No Preservatives</h3><p>Made with simple, recognisable ingredients and absolutely zero artificial preservatives or synthetic colours.</p></div>
+                        <div class="benefit-card"><h3>Plant-Based Goodness</h3><p>Completely vegetarian and naturally vegan-friendly. A wholesome plant-based snack suitable for the whole family.</p></div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>Perfect single-serving snack for office, travel, or tea-time</li>
+                            <li>Great for trying tangy tomato flavour before committing to the 250g pouch</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

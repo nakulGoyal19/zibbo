@@ -76,15 +76,35 @@
         "image": "https://www.zibbofoods.com/assets/images/products/red-standup/1-front.png",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "mini-100g",
-        "weight": "100g",
+        "weight": {"@type": "QuantitativeValue", "value": 100, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/makhana-mini-pack/",
             "priceCurrency": "INR",
             "price": "159",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "returnPolicySeasonalOverride": [],
+                "refundType": "https://schema.org/FullRefund"
+            }
         },
         "aggregateRating": {
             "@type": "AggregateRating",
@@ -100,15 +120,34 @@
         "image": "https://www.zibbofoods.com/assets/images/products/gold/1-front.png",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "gold-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/gold-makhana/",
             "priceCurrency": "INR",
             "price": "379",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
         },
         "aggregateRating": {
             "@type": "AggregateRating",
@@ -124,15 +163,34 @@
         "image": "https://www.zibbofoods.com/assets/images/products/red-handle/1-front.png",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "handle-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/makhana-handle-pack/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
         },
         "aggregateRating": {
             "@type": "AggregateRating",
@@ -148,15 +206,34 @@
         "image": "https://www.zibbofoods.com/assets/images/products/premium/1-front.png",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "premium-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/premium-makhana/",
             "priceCurrency": "INR",
             "price": "449",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
         },
         "aggregateRating": {
             "@type": "AggregateRating",
@@ -172,14 +249,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/peri-peri/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "peri-peri-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/peri-peri-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -190,14 +292,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/cream-onion/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "cream-onion-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/cream-onion-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -208,14 +335,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/cheddar-cheese/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "cheddar-cheese-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/cheddar-cheese-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -226,14 +378,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/tangy-tomato/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "tangy-tomato-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -244,14 +421,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/minty-pudina/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "minty-pudina-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/minty-pudina-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -262,14 +464,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/himalayan-salt/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "himalayan-salt-70g",
+        "weight": {"@type": "QuantitativeValue", "value": 70, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/himalayan-salt-makhana-box/",
             "priceCurrency": "INR",
             "price": "299",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -280,15 +507,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/peri-peri/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "peri-peri-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/peri-peri-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -299,15 +550,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/cream-onion/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "cream-onion-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/cream-onion-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -318,15 +593,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/cheddar-cheese/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "cheddar-cheese-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/cheddar-cheese-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -337,15 +636,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/tangy-tomato/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "tangy-tomato-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -356,15 +679,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/minty-pudina/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "minty-pudina-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/minty-pudina-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -375,15 +722,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/himalayan-salt/1-front-pouch.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "himalayan-salt-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/himalayan-salt-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -394,15 +765,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/magic-masala/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "magic-masala-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/magic-masala-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -413,15 +808,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/smokey-barbeque/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "smokey-barbeque-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/smokey-barbeque-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     },
     {
@@ -432,15 +851,39 @@
         "image": "https://www.zibbofoods.com/assets/images/products/lemon-chilli/1-front.jpg",
         "brand": {"@type": "Brand", "name": "Zibbo Foods"},
         "sku": "lemon-chilli-250g",
-        "weight": "250g",
+        "weight": {"@type": "QuantitativeValue", "value": 250, "unitCode": "GRM"},
         "offers": {
             "@type": "Offer",
-            "url": "https://www.zibbofoods.com/#products",
+            "url": "https://www.zibbofoods.com/products/lemon-chilli-makhana-250g/",
             "priceCurrency": "INR",
             "price": "329",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+            "seller": {"@type": "Organization", "name": "Zibbo Foods"},
+            "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "IN"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "d"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 7, "unitCode": "d"}
+                },
+                "shippingRate": {"@type": "MonetaryAmount", "value": "50", "currency": "INR"}
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 7,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn",
+                "refundType": "https://schema.org/FullRefund"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "3"
         }
     }]
     </script>
@@ -631,11 +1074,11 @@
                 <!-- Magic Masala 250g Pouch (NEW) -->
                 <div class="product-card product-card--flavour product-card--pouch product-card--new" data-product-id="magic-masala-250g" data-product-name="Magic Masala Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#1565C0;">Magic Masala</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/magic-masala/1-front.jpg"]'>
-                        <img src="assets/images/products/magic-masala/1-front.jpg" alt="Zibbo Magic Masala Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/magic-masala-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/magic-masala/1-front.jpg" alt="Zibbo Magic Masala Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Magic Masala Makhana</h3>
+                        <h3><a href="/products/magic-masala-makhana-250g/" class="product-card-link">Magic Masala Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">A bold, aromatic blend of Indian spices on roasted makhana. The classic masala crunch you love.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Spiced</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -663,11 +1106,11 @@
                 <!-- Smokey Barbeque 250g Pouch (NEW) -->
                 <div class="product-card product-card--flavour product-card--pouch product-card--new" data-product-id="smokey-barbeque-250g" data-product-name="Smokey Barbeque Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#4E342E;">Smokey BBQ</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/smokey-barbeque/1-front.jpg"]'>
-                        <img src="assets/images/products/smokey-barbeque/1-front.jpg" alt="Zibbo Smokey Barbeque Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/smokey-barbeque-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/smokey-barbeque/1-front.jpg" alt="Zibbo Smokey Barbeque Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Smokey Barbeque Makhana</h3>
+                        <h3><a href="/products/smokey-barbeque-makhana-250g/" class="product-card-link">Smokey Barbeque Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Rich, smoky barbeque flavoured roasted makhana. A deep, satisfying crunch with every bite.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Smoky</li><li>Rich in Fibre</li><li>No Preservatives</li></ul>
@@ -695,11 +1138,11 @@
                 <!-- Lemon Chilli 250g Pouch (NEW) -->
                 <div class="product-card product-card--flavour product-card--pouch product-card--new" data-product-id="lemon-chilli-250g" data-product-name="Lemon Chilli Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#F57F17;">Lemon Chilli</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/lemon-chilli/1-front.jpg"]'>
-                        <img src="assets/images/products/lemon-chilli/1-front.jpg" alt="Zibbo Lemon Chilli Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/lemon-chilli-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/lemon-chilli/1-front.jpg" alt="Zibbo Lemon Chilli Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Lemon Chilli Makhana</h3>
+                        <h3><a href="/products/lemon-chilli-makhana-250g/" class="product-card-link">Lemon Chilli Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Zesty lemon and fiery chilli flavoured roasted makhana. A tangy kick in every crunchy bite.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Zesty</li><li>Plant Based</li><li>No Preservatives</li></ul>
@@ -727,11 +1170,11 @@
                 <!-- Peri Peri 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="peri-peri-250g" data-product-name="Peri Peri Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#C62828;">Peri Peri</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/peri-peri/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/peri-peri/1-front-pouch.jpg" alt="Zibbo Peri Peri Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/peri-peri-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/peri-peri/1-front-pouch.jpg" alt="Zibbo Peri Peri Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Peri Peri Makhana</h3>
+                        <h3><a href="/products/peri-peri-makhana-250g/" class="product-card-link">Peri Peri Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Fiery peri peri flavoured roasted makhana in a bigger resealable pouch. Bold heat, guilt-free crunch.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Spicy</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -759,11 +1202,11 @@
                 <!-- Cream & Onion 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="cream-onion-250g" data-product-name="Cream &amp; Onion Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#558B2F;">Cream &amp; Onion</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/cream-onion/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/cream-onion/1-front-pouch.jpg" alt="Zibbo Cream and Onion Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/cream-onion-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/cream-onion/1-front-pouch.jpg" alt="Zibbo Cream and Onion Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Cream &amp; Onion Makhana</h3>
+                        <h3><a href="/products/cream-onion-makhana-250g/" class="product-card-link">Cream &amp; Onion Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Creamy, savoury cream and onion flavoured roasted makhana. A classic favourite in a bigger pouch.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Savoury</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -791,11 +1234,11 @@
                 <!-- Cheddar Cheese 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="cheddar-cheese-250g" data-product-name="Cheddar Cheese Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#F9A825;">Cheddar Cheese</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/cheddar-cheese/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/cheddar-cheese/1-front-pouch.jpg" alt="Zibbo Cheddar Cheese Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/cheddar-cheese-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/cheddar-cheese/1-front-pouch.jpg" alt="Zibbo Cheddar Cheese Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Cheddar Cheese Makhana</h3>
+                        <h3><a href="/products/cheddar-cheese-makhana-250g/" class="product-card-link">Cheddar Cheese Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Rich cheddar cheese flavoured roasted makhana. Cheesy, crunchy, irresistible — now in 250g.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Cheesy</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -823,11 +1266,11 @@
                 <!-- Tangy Tomato 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="tangy-tomato-250g" data-product-name="Tangy Tomato Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#E65100;">Tangy Tomato</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/tangy-tomato/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/tangy-tomato/1-front-pouch.jpg" alt="Zibbo Tangy Tomato Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/tangy-tomato-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/tangy-tomato/1-front-pouch.jpg" alt="Zibbo Tangy Tomato Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Tangy Tomato Makhana</h3>
+                        <h3><a href="/products/tangy-tomato-makhana-250g/" class="product-card-link">Tangy Tomato Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Tangy tomato flavoured roasted makhana. Zesty, tangy, and full of flavour — family size pouch.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Tangy</li><li>Rich in Fibre</li><li>No Preservatives</li></ul>
@@ -855,11 +1298,11 @@
                 <!-- Minty Pudina 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="minty-pudina-250g" data-product-name="Minty Pudina Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#2E7D32;">Minty Pudina</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/minty-pudina/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/minty-pudina/1-front-pouch.jpg" alt="Zibbo Minty Pudina Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/minty-pudina-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/minty-pudina/1-front-pouch.jpg" alt="Zibbo Minty Pudina Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Minty Pudina Makhana</h3>
+                        <h3><a href="/products/minty-pudina-makhana-250g/" class="product-card-link">Minty Pudina Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Cool minty pudina flavoured roasted makhana. Refreshing crunch in every bite — bigger pouch.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Refreshing</li><li>Plant Based</li><li>No Preservatives</li></ul>
@@ -887,11 +1330,11 @@
                 <!-- Himalayan Salt 250g Pouch -->
                 <div class="product-card product-card--flavour product-card--pouch" data-product-id="himalayan-salt-250g" data-product-name="Himalayan Salt Makhana 250g" data-product-price="329">
                     <div class="product-card-badge" style="background:#AD1457;">Himalayan Salt</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/himalayan-salt/1-front-pouch.jpg"]'>
-                        <img src="assets/images/products/himalayan-salt/1-front-pouch.jpg" alt="Zibbo Himalayan Salt Makhana 250g Pouch">
+                    <div class="product-card-img">
+                        <a href="/products/himalayan-salt-makhana-250g/" class="product-card-img-link"><img src="assets/images/products/himalayan-salt/1-front-pouch.jpg" alt="Zibbo Himalayan Salt Makhana 250g Pouch"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Himalayan Salt Makhana</h3>
+                        <h3><a href="/products/himalayan-salt-makhana-250g/" class="product-card-link">Himalayan Salt Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Lightly salted with Himalayan pink salt roasted makhana. Simple, pure, delicious — family size.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Lightly Salted</li><li>Rich in Fibre</li><li>No Preservatives</li></ul>
@@ -927,13 +1370,11 @@
                 <!-- Red Standup 100g — Mini -->
                 <div class="product-card" data-product-id="mini-100g" data-product-name="Makhana Mini Pack" data-product-price="159">
                     <div class="product-card-badge" style="background:#B71C1C;">Mini</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/red-standup/1-front.png","assets/images/products/red-standup/2-back.png"]'>
-                        <img src="assets/images/products/red-standup/1-front.png" alt="Zibbo Makhana Mini Pack front">
-                        <div class="gallery-dots"><span class="gdot active"></span><span class="gdot"></span></div>
-                        <div class="gallery-expand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+                    <div class="product-card-img">
+                        <a href="/products/makhana-mini-pack/" class="product-card-img-link"><img src="assets/images/products/red-standup/1-front.png" alt="Zibbo Makhana Mini Pack front"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Makhana Mini Pack</h3>
+                        <h3><a href="/products/makhana-mini-pack/" class="product-card-link">Makhana Mini Pack</a></h3>
                         <p class="product-card-sub">100g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Perfect on-the-go size. Premium makhana in a handy resealable zip-lock standup pouch.</p>
                         <ul class="product-card-tags"><li>Plant Based</li><li>Rich in Fibre</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -961,13 +1402,11 @@
                 <!-- Gold 250g -->
                 <div class="product-card product-card--gold" data-product-id="gold-250g" data-product-name="Gold Makhana" data-product-price="379">
                     <div class="product-card-badge" style="background:#F9A825;">Gold</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/gold/1-front.png","assets/images/products/gold/2-back.png"]'>
-                        <img src="assets/images/products/gold/1-front.png" alt="Zibbo Gold Makhana front">
-                        <div class="gallery-dots"><span class="gdot active"></span><span class="gdot"></span></div>
-                        <div class="gallery-expand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+                    <div class="product-card-img">
+                        <a href="/products/gold-makhana/" class="product-card-img-link"><img src="assets/images/products/gold/1-front.png" alt="Zibbo Gold Makhana front"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Gold Makhana</h3>
+                        <h3><a href="/products/gold-makhana/" class="product-card-link">Gold Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Jumbo-sized, handpicked makhana in a resealable zip-lock standup pouch. Bigger bites, bigger goodness.</p>
                         <ul class="product-card-tags"><li>Handpicked</li><li>Jumbo Size</li><li>Protein Source</li><li>Rich in Fibre</li></ul>
@@ -995,13 +1434,11 @@
                 <!-- Red Handle 250g — Classic -->
                 <div class="product-card" data-product-id="handle-250g" data-product-name="Makhana Handle Pack" data-product-price="299">
                     <div class="product-card-badge" style="background:#C62828;">Classic</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/red-handle/1-front.png","assets/images/products/red-handle/2-back.png"]'>
-                        <img src="assets/images/products/red-handle/1-front.png" alt="Zibbo Makhana Handle Pack front">
-                        <div class="gallery-dots"><span class="gdot active"></span><span class="gdot"></span></div>
-                        <div class="gallery-expand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+                    <div class="product-card-img">
+                        <a href="/products/makhana-handle-pack/" class="product-card-img-link"><img src="assets/images/products/red-handle/1-front.png" alt="Zibbo Makhana Handle Pack front"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Makhana Handle Pack</h3>
+                        <h3><a href="/products/makhana-handle-pack/" class="product-card-link">Makhana Handle Pack</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Handle Pack</p>
                         <p class="product-card-desc">Our everyday makhana — light, crunchy and wholesome. The perfect guilt-free snack for any time of day.</p>
                         <ul class="product-card-tags"><li>Plant Based</li><li>Rich in Fibre</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -1029,13 +1466,11 @@
                 <!-- Premium Green 250g -->
                 <div class="product-card product-card--premium" data-product-id="premium-250g" data-product-name="Premium Makhana" data-product-price="449">
                     <div class="product-card-badge" style="background:#2E7D32;">Premium</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/premium/1-front.png","assets/images/products/premium/2-back.png"]'>
-                        <img src="assets/images/products/premium/1-front.png" alt="Zibbo Premium Makhana front">
-                        <div class="gallery-dots"><span class="gdot active"></span><span class="gdot"></span></div>
-                        <div class="gallery-expand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+                    <div class="product-card-img">
+                        <a href="/products/premium-makhana/" class="product-card-img-link"><img src="assets/images/products/premium/1-front.png" alt="Zibbo Premium Makhana front"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Premium Makhana</h3>
+                        <h3><a href="/products/premium-makhana/" class="product-card-link">Premium Makhana</a></h3>
                         <p class="product-card-sub">250g &nbsp;·&nbsp; Zip-lock Pouch</p>
                         <p class="product-card-desc">Our most premium, largest-grade makhana. Individually handpicked, in a resealable zip-lock standup pouch.</p>
                         <ul class="product-card-tags"><li>Handpicked</li><li>Largest Grade</li><li>Protein Source</li><li>Rich in Fibre</li></ul>
@@ -1071,11 +1506,11 @@
                 <!-- Peri Peri -->
                 <div class="product-card product-card--flavour" data-product-id="peri-peri-70g" data-product-name="Peri Peri Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#C62828;">Peri Peri</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/peri-peri/1-front.jpg"]'>
-                        <img src="assets/images/products/peri-peri/1-front.jpg" alt="Zibbo Peri Peri Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/peri-peri-makhana-box/" class="product-card-img-link"><img src="assets/images/products/peri-peri/1-front.jpg" alt="Zibbo Peri Peri Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Peri Peri Makhana</h3>
+                        <h3><a href="/products/peri-peri-makhana-box/" class="product-card-link">Peri Peri Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Fiery peri peri flavoured roasted makhana. Bold heat, guilt-free crunch.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Spicy</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -1100,11 +1535,11 @@
                 <!-- Cream & Onion -->
                 <div class="product-card product-card--flavour" data-product-id="cream-onion-70g" data-product-name="Cream &amp; Onion Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#558B2F;">Cream &amp; Onion</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/cream-onion/1-front.jpg"]'>
-                        <img src="assets/images/products/cream-onion/1-front.jpg" alt="Zibbo Cream and Onion Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/cream-onion-makhana-box/" class="product-card-img-link"><img src="assets/images/products/cream-onion/1-front.jpg" alt="Zibbo Cream and Onion Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Cream &amp; Onion Makhana</h3>
+                        <h3><a href="/products/cream-onion-makhana-box/" class="product-card-link">Cream &amp; Onion Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Creamy, savoury cream and onion flavoured roasted makhana. A classic favourite.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Savoury</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -1129,11 +1564,11 @@
                 <!-- Cheddar Cheese -->
                 <div class="product-card product-card--flavour" data-product-id="cheddar-cheese-70g" data-product-name="Cheddar Cheese Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#F9A825;">Cheddar Cheese</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/cheddar-cheese/1-front.jpg"]'>
-                        <img src="assets/images/products/cheddar-cheese/1-front.jpg" alt="Zibbo Cheddar Cheese Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/cheddar-cheese-makhana-box/" class="product-card-img-link"><img src="assets/images/products/cheddar-cheese/1-front.jpg" alt="Zibbo Cheddar Cheese Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Cheddar Cheese Makhana</h3>
+                        <h3><a href="/products/cheddar-cheese-makhana-box/" class="product-card-link">Cheddar Cheese Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Rich cheddar cheese flavoured roasted makhana. Cheesy, crunchy, irresistible.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Cheesy</li><li>Protein Source</li><li>No Preservatives</li></ul>
@@ -1158,11 +1593,11 @@
                 <!-- Tangy Tomato -->
                 <div class="product-card product-card--flavour" data-product-id="tangy-tomato-70g" data-product-name="Tangy Tomato Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#E65100;">Tangy Tomato</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/tangy-tomato/1-front.jpg"]'>
-                        <img src="assets/images/products/tangy-tomato/1-front.jpg" alt="Zibbo Tangy Tomato Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/tangy-tomato-makhana-box/" class="product-card-img-link"><img src="assets/images/products/tangy-tomato/1-front.jpg" alt="Zibbo Tangy Tomato Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Tangy Tomato Makhana</h3>
+                        <h3><a href="/products/tangy-tomato-makhana-box/" class="product-card-link">Tangy Tomato Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Tangy tomato flavoured roasted makhana. Zesty, tangy, and full of flavour.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Tangy</li><li>Rich in Fibre</li><li>No Preservatives</li></ul>
@@ -1187,11 +1622,11 @@
                 <!-- Minty Pudina -->
                 <div class="product-card product-card--flavour" data-product-id="minty-pudina-70g" data-product-name="Minty Pudina Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#2E7D32;">Minty Pudina</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/minty-pudina/1-front.jpg"]'>
-                        <img src="assets/images/products/minty-pudina/1-front.jpg" alt="Zibbo Minty Pudina Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/minty-pudina-makhana-box/" class="product-card-img-link"><img src="assets/images/products/minty-pudina/1-front.jpg" alt="Zibbo Minty Pudina Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Minty Pudina Makhana</h3>
+                        <h3><a href="/products/minty-pudina-makhana-box/" class="product-card-link">Minty Pudina Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Cool minty pudina flavoured roasted makhana. Refreshing crunch in every bite.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Refreshing</li><li>Plant Based</li><li>No Preservatives</li></ul>
@@ -1216,11 +1651,11 @@
                 <!-- Himalayan Salt -->
                 <div class="product-card product-card--flavour" data-product-id="himalayan-salt-70g" data-product-name="Himalayan Salt Makhana" data-product-price="299">
                     <div class="product-card-badge" style="background:#AD1457;">Himalayan Salt</div>
-                    <div class="product-card-img" data-gallery='["assets/images/products/himalayan-salt/1-front.jpg"]'>
-                        <img src="assets/images/products/himalayan-salt/1-front.jpg" alt="Zibbo Himalayan Salt Makhana">
+                    <div class="product-card-img">
+                        <a href="/products/himalayan-salt-makhana-box/" class="product-card-img-link"><img src="assets/images/products/himalayan-salt/1-front.jpg" alt="Zibbo Himalayan Salt Makhana"></a>
                     </div>
                     <div class="product-card-body">
-                        <h3>Himalayan Salt Makhana</h3>
+                        <h3><a href="/products/himalayan-salt-makhana-box/" class="product-card-link">Himalayan Salt Makhana</a></h3>
                         <p class="product-card-sub">60-77g &nbsp;·&nbsp; Box Pack</p>
                         <p class="product-card-desc">Lightly salted with Himalayan pink salt roasted makhana. Simple, pure, delicious.</p>
                         <ul class="product-card-tags"><li>Roasted</li><li>Lightly Salted</li><li>Rich in Fibre</li><li>No Preservatives</li></ul>

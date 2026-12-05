@@ -40,24 +40,70 @@
         "name": "Zibbo Magic Masala Makhana 250g",
         "description": "A bold, aromatic blend of Indian spices on roasted makhana. The classic masala crunch you love. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/magic-masala/1-front.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "magic-masala-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/magic-masala-makhana-250g/",
-            "priceCurrency": "INR",
-            "price": "329",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/magic-masala-makhana-250g/",
+                "priceCurrency": "INR",
+                "price": "329",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,65 @@
                                 <a href="https://link.amazon/B0hoUWVci" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>Zibbo Magic Masala Makhana is inspired by India's beloved chaat masala — that unmistakable blend of spices you associate with street-side snacks, bustling markets, and flavours that make your taste buds come alive. We have taken the OG Indian snack seasoning and paired it with the light, airy crunch of roasted fox nuts to create something that feels indulgent yet stays genuinely healthy. If you have ever wished your favourite masala chips came without the guilt, this is your answer.</p>
+                    <p>The bold aromatic spice blend layers coriander, cumin, chilli, amchur (dry mango), turmeric, and black pepper in a carefully balanced ratio. Each makhana carries a hit of warmth from the chilli, a citrusy tang from the amchur, and the earthy depth of freshly ground cumin. The seasoning is roasted onto the fox nuts rather than dusted on, so the flavour holds through every bite without leaving residue on your fingers.</p>
+                    <p>Magic Masala is the crowd-pleaser of the Zibbo range — the one you bring to a house party, keep on your desk for mid-afternoon cravings, or pour into a bowl for movie night. The 250g zip-lock pouch is family-sized and resealable, though we find it rarely lasts long enough to need resealing.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Magic Masala Seasoning</li>
+                        <li>Coriander</li>
+                        <li>Cumin</li>
+                        <li>Chilli Powder</li>
+                        <li>Amchur (Dry Mango)</li>
+                        <li>Salt</li>
+                        <li>Turmeric</li>
+                        <li>Black Pepper</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>415 kcal</td></tr>
+                            <tr><td>Protein</td><td>10 g</td></tr>
+                            <tr><td>Total Fat</td><td>17 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>55 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>4 g</td></tr>
+                            <tr><td>Sodium</td><td>560 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card"><h3>Rich in Protein</h3><p>With 10g of plant protein per 100g, makhana delivers a natural protein boost that helps fuel your day without relying on processed protein bars.</p></div>
+                        <div class="benefit-card"><h3>Guilt-Free Snacking</h3><p>Significantly lower in calories than fried chips and namkeens. All the masala flavour you crave, with a fraction of the fat from traditional fried snacks.</p></div>
+                        <div class="benefit-card"><h3>Rich in Antioxidants</h3><p>Makhana contains kaempferol, a powerful antioxidant linked to reduced inflammation. Combined with turmeric in the seasoning, every handful packs a protective punch.</p></div>
+                        <div class="benefit-card"><h3>No Preservatives</h3><p>Made with real spices and zero artificial preservatives or MSG. Every ingredient on the label is something your grandmother would recognise.</p></div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>Reseal the zip-lock pouch after every use to retain freshness</li>
+                            <li>Ideal for house parties, movie nights, and game-day snacking</li>
+                            <li>Pair with a cold drink or masala chai for the ultimate combo</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

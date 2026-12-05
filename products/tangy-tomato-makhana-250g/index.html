@@ -40,24 +40,70 @@
         "name": "Zibbo Tangy Tomato Makhana 250g",
         "description": "Tangy tomato flavoured roasted makhana. Zesty, tangy, and full of flavour — family size pouch. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/tangy-tomato/1-front-pouch.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "tangy-tomato-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-250g/",
-            "priceCurrency": "INR",
-            "price": "329",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/tangy-tomato-makhana-250g/",
+                "priceCurrency": "INR",
+                "price": "329",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,74 @@
                                 <a href="https://link.amazon/B03sCEYaU" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>Zibbo Tangy Tomato Makhana captures the vibrant, zesty spirit of ripe tomatoes in every single bite. If you have ever loved the tangy rush of ketchup-flavoured chips but wished for a healthier version, this is exactly that — the same punchy, mouth-watering tomato flavour layered over roasted makhana instead of a fried potato crisp. The tanginess hits first, followed by a subtle sweetness, and finishes with a gentle chilli warmth that ties everything together.</p>
+                    <p>Tomato-flavoured snacks hold a special place in Indian snacking culture, and this variant honours that legacy with a clean, honest recipe. The seasoning is crafted from real tomato powder and carefully balanced spices, delivering a bright, authentic taste without any artificial colours or flavour enhancers. Every makhana is roasted to a satisfying crunch, locking in the tangy coating so it does not flake off or settle at the bottom of the pouch.</p>
+                    <p>Tangy Tomato Makhana is a crowd-pleaser at every gathering — from kids' birthday parties to office break rooms. It pairs beautifully with a cold glass of nimbu paani on a hot afternoon, works as a standalone snack during train journeys, and makes a fantastic topping when crushed over salads or chaat. This is versatile, vibrant snacking at its best.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Tomato Seasoning</li>
+                        <li>Tomato Powder</li>
+                        <li>Salt</li>
+                        <li>Sugar</li>
+                        <li>Citric Acid</li>
+                        <li>Chilli Powder</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>410 kcal</td></tr>
+                            <tr><td>Protein</td><td>9 g</td></tr>
+                            <tr><td>Total Fat</td><td>16 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>57 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>4.2 g</td></tr>
+                            <tr><td>Sodium</td><td>540 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>High in Fibre</h3>
+                            <p>With 4.2 g of dietary fibre per 100 g, Tangy Tomato Makhana supports healthy digestion and keeps you feeling satisfied for longer between meals.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Plant-Based Goodness</h3>
+                            <p>Entirely vegetarian and naturally vegan-friendly, this makhana is made from pure, plant-sourced ingredients with nothing artificial added.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>No Preservatives</h3>
+                            <p>Our recipe is free from artificial preservatives, synthetic colours, and flavour enhancers. Every ingredient on the list is there for a reason.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Good for Heart</h3>
+                            <p>Naturally low in saturated fat and completely cholesterol-free, makhana supports cardiovascular health as part of a balanced, nutritious diet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>Reseal the zip-lock pouch after every use to retain freshness and crunch</li>
+                            <li>Perfect as a tangy tea-time snack, travel munch, or crushed over salads and chaat</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

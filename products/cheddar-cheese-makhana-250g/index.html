@@ -40,24 +40,70 @@
         "name": "Zibbo Cheddar Cheese Makhana 250g",
         "description": "Rich cheddar cheese flavoured roasted makhana. Cheesy, crunchy, irresistible — now in 250g. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/cheddar-cheese/1-front-pouch.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "cheddar-cheese-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/cheddar-cheese-makhana-250g/",
-            "priceCurrency": "INR",
-            "price": "329",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/cheddar-cheese-makhana-250g/",
+                "priceCurrency": "INR",
+                "price": "329",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,73 @@
                                 <a href="https://link.amazon/B05Ldos1f" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>If you have ever wished that the irresistible taste of cheddar cheese came wrapped in a healthier package, Zibbo Cheddar Cheese Makhana is exactly what you have been waiting for. Each makhana is generously coated with a rich, bold cheddar cheese seasoning that delivers an intensely savoury, umami-laden bite. The cheese flavour is deep and authentic — not the synthetic, powdery kind, but a real, rounded cheddar taste that lingers on the palate.</p>
+                    <p>What sets this apart from the countless cheese-flavoured snacks on the market is the base itself. Instead of a fried corn puff or a greasy chip, you get a roasted makhana — naturally light, airy, and packed with protein. The contrast between the crunchy, cloud-like texture of the fox nut and the bold, cheesy coating creates a snacking experience that is as unique as it is addictive.</p>
+                    <p>Cheddar Cheese Makhana is a hit at house parties, a trusted companion during long work-from-home afternoons, and a brilliant swap for anyone trying to move away from processed cheese snacks. Keep a pouch in your bag, your desk drawer, or your car — wherever cheese cravings strike, Zibbo has you covered.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Cheddar Cheese Seasoning</li>
+                        <li>Cheese Powder</li>
+                        <li>Salt</li>
+                        <li>Yeast Extract</li>
+                        <li>Citric Acid</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>425 kcal</td></tr>
+                            <tr><td>Protein</td><td>10.5 g</td></tr>
+                            <tr><td>Total Fat</td><td>19 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>53 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>3.5 g</td></tr>
+                            <tr><td>Sodium</td><td>600 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Rich in Protein</h3>
+                            <p>With over 10 g of protein per 100 g, makhana provides a solid plant-based protein boost that supports muscle health and keeps energy levels steady.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Good for Heart</h3>
+                            <p>Low in saturated fat and completely cholesterol-free, makhana is a heart-friendly snack that fits right into a balanced, mindful diet.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Guilt-Free Snacking</h3>
+                            <p>Roasted to perfection rather than deep-fried, each serving is significantly lower in calories compared to traditional cheese puffs and cheese-flavoured chips.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Rich in Antioxidants</h3>
+                            <p>Makhana is a natural source of kaempferol, a potent antioxidant linked to anti-inflammatory benefits and improved cellular defence.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>Reseal the zip-lock pouch after every use to retain freshness and that cheesy crunch</li>
+                            <li>Perfect as a party snack, work-from-home munch, or on-the-go cheese fix</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

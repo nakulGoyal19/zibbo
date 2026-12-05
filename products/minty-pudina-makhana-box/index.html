@@ -40,19 +40,70 @@
         "name": "Zibbo Minty Pudina Makhana Box",
         "description": "Cool minty pudina flavoured roasted makhana. Refreshing crunch in every bite. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/minty-pudina/1-front.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "minty-pudina-70g",
-        "weight": "60-77g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 70,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/minty-pudina-makhana-box/",
-            "priceCurrency": "INR",
-            "price": "299",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/minty-pudina-makhana-box/",
+                "priceCurrency": "INR",
+                "price": "299",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
+        },
+        "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -134,6 +185,62 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>Zibbo Minty Pudina Makhana is a refreshing twist on traditional snacking. Each roasted fox nut is seasoned with a cooling blend of dried mint, coriander, and a whisper of green chilli that leaves a clean, invigorating taste on your tongue. The flavour is inspired by classic Indian pudina chutney, reimagined as a crunchy, grab-and-go snack that feels light and revitalising with every handful.</p>
+                    <p>The box pack is your pocket-sized introduction to this uniquely Indian flavour. Slip one into your gym bag for a post-workout nibble, offer it as a palate cleanser between courses at a dinner party, or simply enjoy it with your evening chai. The compact format also makes it a thoughtful, affordable gift item when you want to share something different and delightful.</p>
+                    <p>Minty pudina stands out in our range for its refreshing character. Where other flavours bring heat or tang, pudina brings cool composure and herbal depth. It is naturally rich in fibre, free from preservatives, and roasted rather than fried. If the box wins you over, the 250g pouch ensures you never run out.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Pudina Seasoning</li>
+                        <li>Dried Mint</li>
+                        <li>Salt</li>
+                        <li>Citric Acid</li>
+                        <li>Green Chilli Powder</li>
+                        <li>Coriander Powder</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>405 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.2 g</td></tr>
+                            <tr><td>Total Fat</td><td>16 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>56 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>4.5 g</td></tr>
+                            <tr><td>Sodium</td><td>490 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card"><h3>Rich in Antioxidants</h3><p>Makhana naturally contains kaempferol, a potent antioxidant that helps fight inflammation and supports overall cellular health.</p></div>
+                        <div class="benefit-card"><h3>High in Fibre</h3><p>With 4.5g of fibre per 100g, it supports healthy digestion and helps you feel full between meals.</p></div>
+                        <div class="benefit-card"><h3>Low in Sodium</h3><p>One of the lowest sodium options in our range, making it an especially good choice for health-conscious snackers.</p></div>
+                        <div class="benefit-card"><h3>Guilt-Free Snacking</h3><p>Roasted, not fried, with fewer calories than typical packaged snacks. Enjoy the crunch without any regret.</p></div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>A refreshing snack after meals or alongside evening chai</li>
+                            <li>Great for trying minty pudina flavour before committing to the 250g pouch</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

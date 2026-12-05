@@ -40,24 +40,70 @@
         "name": "Zibbo Gold Makhana",
         "description": "Jumbo-sized, handpicked makhana in a resealable zip-lock standup pouch. Bigger bites, bigger goodness. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/gold/1-front.png",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "gold-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/gold-makhana/",
-            "priceCurrency": "INR",
-            "price": "379",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/gold-makhana/",
+                "priceCurrency": "INR",
+                "price": "379",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,70 @@
                                 <a href="https://link.amazon/B00APUrxX" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Product</h2>
+                    <p>Zibbo Gold Makhana is the gold standard of fox nuts — jumbo-sized, handpicked, and selected for their exceptional size and roundness. Every makhana in this pack has been carefully sorted by hand to ensure you get only the largest, most perfectly formed fox nuts. This is the pack you reach for when you want bigger bites and bigger satisfaction from your makhana snacking.</p>
+                    <p>Packed in a generous 250g resealable zip-lock standup pouch, Gold Makhana is perfect for families, festive occasions, or anyone who appreciates premium quality. The jumbo size makes these fox nuts ideal for roasting with ghee for a traditional treat, frying with spices for a crunchy namkeen, or adding to curries and kheer for extra richness. And because they're larger, each piece delivers a more satisfying crunch.</p>
+                    <p>Like all Zibbo plain makhana, this is a single-ingredient product — 100% roasted fox nuts with absolutely nothing added. No oil, no salt, no preservatives, no flavouring. Just pure makhana, handpicked for its jumbo grade, so you can prepare it exactly the way you like.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts) — Jumbo Grade, Handpicked</li>
+                    </ul>
+                    <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">Single ingredient. No oil, no salt, no preservatives, no additives. Just pure roasted makhana in jumbo grade.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>347 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.7g</td></tr>
+                            <tr><td>Total Fat</td><td>0.1g</td></tr>
+                            <tr><td>Carbohydrates</td><td>76.9g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>14.7g</td></tr>
+                            <tr><td>Sodium</td><td>0mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Handpicked Quality</h3>
+                            <p>Every makhana in this pack is sorted by hand to ensure consistent jumbo size, uniform roundness, and the perfect crunch you expect from a gold-grade product.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Jumbo Size</h3>
+                            <p>Larger fox nuts mean bigger bites and more satisfying snacking. The jumbo grade is preferred for roasting, frying, and adding to festive dishes like kheer and makhane ki sabzi.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Zero Preservatives</h3>
+                            <p>No chemicals, no additives, no artificial processing. Zibbo Gold Makhana is 100% natural — roasted fox nuts and nothing else. Clean snacking at its finest.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Versatile</h3>
+                            <p>Eat plain, roast with ghee, fry with spices, add to curries, or use in desserts. Jumbo makhana is the most versatile grade — perfect for any recipe or snacking occasion.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Roast in a pan with ghee, rock salt, and a squeeze of lemon for the classic makhana experience</li>
+                            <li>Fry with turmeric, chilli, and curry leaves for a crispy, spiced namkeen</li>
+                            <li>Add to makhane ki sabzi, paneer dishes, or rich gravies for extra texture</li>
+                            <li>Use in kheer, payasam, or other festive desserts for a traditional touch</li>
+                            <li>Snack straight from the pack for a quick, protein-rich bite between meals</li>
+                            <li>Store in a cool, dry place. Reseal the zip-lock pouch after every use to maintain crunch and freshness</li>
+                        </ul>
                     </div>
                 </div>
             </div>

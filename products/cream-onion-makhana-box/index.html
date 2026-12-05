@@ -40,19 +40,70 @@
         "name": "Zibbo Cream & Onion Makhana Box",
         "description": "Creamy, savoury cream and onion flavoured roasted makhana. A classic favourite. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/cream-onion/1-front.jpg",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "cream-onion-70g",
-        "weight": "60-77g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 70,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/cream-onion-makhana-box/",
-            "priceCurrency": "INR",
-            "price": "299",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/cream-onion-makhana-box/",
+                "priceCurrency": "INR",
+                "price": "299",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
+        },
+        "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -134,6 +185,62 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Flavour</h2>
+                    <p>Zibbo Cream &amp; Onion Makhana combines the universally loved cream and onion flavour profile with the natural crunch of roasted fox nuts. The seasoning blends smooth cream powder with savoury onion and a hint of garlic, creating a rich, moreish taste that feels indulgent yet stays true to clean snacking. Every bite delivers that familiar, comforting flavour you know from classic chips, but on a base that is naturally protein-rich and preservative-free.</p>
+                    <p>This handy box pack is your introduction to one of our most popular flavours. Compact enough to slip into a desk drawer, handbag, or lunchbox, it offers the perfect amount for a single sitting. It also makes a thoughtful addition to gift hampers, party favour bags, or office snack stations where you want to offer variety without excess.</p>
+                    <p>If cream and onion is already your go-to, this box is a convenient on-the-go format. If you have never tried flavoured makhana before, there is no better starting point than this crowd-pleasing classic. Love it? Upgrade to the 250g family pouch for everyday snacking at home.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts)</li>
+                        <li>Sunflower Oil</li>
+                        <li>Cream &amp; Onion Seasoning</li>
+                        <li>Onion Powder</li>
+                        <li>Cream Powder</li>
+                        <li>Salt</li>
+                        <li>Sugar</li>
+                        <li>Garlic Powder</li>
+                    </ul>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>415 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.5 g</td></tr>
+                            <tr><td>Total Fat</td><td>17 g</td></tr>
+                            <tr><td>Carbohydrates</td><td>56 g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>3.8 g</td></tr>
+                            <tr><td>Sodium</td><td>520 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card"><h3>High in Fibre</h3><p>Supports digestive health and keeps you feeling full longer, making it a smarter alternative to processed snacks.</p></div>
+                        <div class="benefit-card"><h3>No Preservatives</h3><p>Made with a clean, transparent ingredient list. No artificial preservatives, no hidden additives, just honest flavour.</p></div>
+                        <div class="benefit-card"><h3>Plant-Based Goodness</h3><p>100% vegetarian and naturally vegan-friendly. A wholesome plant-based snack the whole family can enjoy.</p></div>
+                        <div class="benefit-card"><h3>Perfect Portion</h3><p>Single-serve box helps you enjoy the right amount without mindless overeating. Snack smart, snack happy.</p></div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Store in a cool, dry place away from direct sunlight</li>
+                            <li>Perfect single-serving snack for office, travel, or tea-time</li>
+                            <li>Great for trying cream &amp; onion flavour before committing to the 250g pouch</li>
+                            <li>Best consumed within 6 months of packaging</li>
+                        </ul>
                     </div>
                 </div>
             </div>

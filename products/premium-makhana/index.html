@@ -40,24 +40,70 @@
         "name": "Zibbo Premium Makhana",
         "description": "Our most premium, largest-grade makhana. Individually handpicked, in a resealable zip-lock standup pouch. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/premium/1-front.png",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "premium-250g",
-        "weight": "250g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 250,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/premium-makhana/",
-            "priceCurrency": "INR",
-            "price": "449",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/premium-makhana/",
+                "priceCurrency": "INR",
+                "price": "449",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,70 @@
                                 <a href="https://link.amazon/B0eD4btTL" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Product</h2>
+                    <p>Zibbo Premium Makhana is the finest makhana you can buy. This is our top-tier offering — the largest grade fox nuts available, individually handpicked and inspected for size, roundness, colour, and crunch. Every single makhana in this pack meets our strictest quality standards, resulting in a product that looks as good as it tastes.</p>
+                    <p>What makes Premium different from Gold? While Gold Makhana features jumbo-sized, handpicked fox nuts, Premium takes it a step further. These are the absolute largest fox nuts in the harvest — individually selected, not just sorted. The result is unmatched uniformity, an extra-satisfying crunch, and a visual appeal that makes this pack ideal for special occasions, premium gifting, and discerning makhana lovers who accept nothing but the best.</p>
+                    <p>Packed in a 250g resealable zip-lock standup pouch, Premium Makhana is perfect for Diwali gifting, puja offerings, festive entertaining, or simply treating yourself. As with all Zibbo plain makhana, this is a single-ingredient product — 100% roasted fox nuts with no oil, no salt, no preservatives, and no additives whatsoever.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts) — Largest Grade, Individually Handpicked</li>
+                    </ul>
+                    <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">Single ingredient. No oil, no salt, no preservatives, no additives. The purest form of premium makhana.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>347 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.7g</td></tr>
+                            <tr><td>Total Fat</td><td>0.1g</td></tr>
+                            <tr><td>Carbohydrates</td><td>76.9g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>14.7g</td></tr>
+                            <tr><td>Sodium</td><td>0mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Largest Grade</h3>
+                            <p>These are the biggest fox nuts in the harvest — the top percentile in size and roundness. Larger makhana means a more satisfying crunch and a more impressive presentation.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Individually Handpicked</h3>
+                            <p>Each makhana is inspected one by one for size, shape, colour, and quality. This meticulous selection process ensures every piece in the pack meets Zibbo's highest standards.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Premium Quality</h3>
+                            <p>Perfect uniformity, pristine white colour, and an extra-crisp texture make this our best product — ideal for gifting, special occasions, and customers who want the very best.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Zero Additives</h3>
+                            <p>100% pure roasted fox nuts. No oil, salt, preservatives, or flavouring — just the natural goodness of makhana in its finest form. As clean as snacking gets.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Savour plain to appreciate the natural crunch and delicate flavour of premium-grade makhana</li>
+                            <li>Roast gently in ghee with a pinch of pink salt for an elevated traditional snack</li>
+                            <li>Serve in a bowl at dinner parties and festive gatherings as a sophisticated appetiser</li>
+                            <li>Use in premium kheer, payasam, or Navratri recipes where the size and quality will shine</li>
+                            <li>Gift in its pouch or pair with other Zibbo products for a thoughtful, healthy present</li>
+                            <li>Store in a cool, dry place. Reseal the zip-lock pouch after every use to preserve the perfect crunch</li>
+                        </ul>
                     </div>
                 </div>
             </div>

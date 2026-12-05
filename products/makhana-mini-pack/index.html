@@ -40,24 +40,70 @@
         "name": "Zibbo Makhana Mini Pack",
         "description": "Perfect on-the-go size. Premium makhana in a handy resealable zip-lock standup pouch. No preservatives.",
         "image": "https://www.zibbofoods.com/assets/images/products/red-standup/1-front.png",
-        "brand": {"@type": "Brand", "name": "Zibbo Foods"},
+        "brand": {
+                "@type": "Brand",
+                "name": "Zibbo Foods"
+        },
         "sku": "mini-100g",
-        "weight": "100g",
+        "weight": {
+                "@type": "QuantitativeValue",
+                "value": 100,
+                "unitCode": "GRM"
+        },
         "offers": {
-            "@type": "Offer",
-            "url": "https://www.zibbofoods.com/products/makhana-mini-pack/",
-            "priceCurrency": "INR",
-            "price": "159",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
-            "seller": {"@type": "Organization", "name": "Zibbo Foods"}
+                "@type": "Offer",
+                "url": "https://www.zibbofoods.com/products/makhana-mini-pack/",
+                "priceCurrency": "INR",
+                "price": "159",
+                "priceValidUntil": "2027-12-31",
+                "availability": "https://schema.org/InStock",
+                "seller": {
+                        "@type": "Organization",
+                        "name": "Zibbo Foods"
+                },
+                "shippingDetails": {
+                        "@type": "OfferShippingDetails",
+                        "shippingDestination": {
+                                "@type": "DefinedRegion",
+                                "addressCountry": "IN"
+                        },
+                        "deliveryTime": {
+                                "@type": "ShippingDeliveryTime",
+                                "handlingTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 1,
+                                        "maxValue": 2,
+                                        "unitCode": "d"
+                                },
+                                "transitTime": {
+                                        "@type": "QuantitativeValue",
+                                        "minValue": 3,
+                                        "maxValue": 7,
+                                        "unitCode": "d"
+                                }
+                        },
+                        "shippingRate": {
+                                "@type": "MonetaryAmount",
+                                "value": "50",
+                                "currency": "INR"
+                        }
+                },
+                "hasMerchantReturnPolicy": {
+                        "@type": "MerchantReturnPolicy",
+                        "applicableCountry": "IN",
+                        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                        "merchantReturnDays": 7,
+                        "returnMethod": "https://schema.org/ReturnByMail",
+                        "returnFees": "https://schema.org/FreeReturn",
+                        "refundType": "https://schema.org/FullRefund"
+                }
         },
         "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3"
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "3"
         }
-    }
+}
     </script>
 
     <script type="application/ld+json">
@@ -142,6 +188,69 @@
                                 <a href="https://link.amazon/B0eDPxCDx" target="_blank" rel="noopener noreferrer" class="btn-amazon-img" title="Buy on Amazon"><img src="../../assets/images/amazon-button.png" alt="Buy now on Amazon" loading="lazy"></a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-page-content">
+                <div class="product-page-section">
+                    <h2>About This Product</h2>
+                    <p>The Zibbo Makhana Mini Pack is the perfect on-the-go snack for anyone who wants a healthy, satisfying bite without the guilt. At just 100g, this compact resealable zip-lock standup pouch fits easily into your bag, desk drawer, or glove compartment — ready whenever hunger strikes. Inside, you'll find premium roasted fox nuts (makhana) with absolutely nothing added: no oil, no salt, no preservatives, no flavouring. Just pure, crunchy makhana.</p>
+                    <p>Whether you're new to makhana and want to try a smaller pack first, or you're looking for a convenient portion-controlled snack for the office or travel, this mini pack has you covered. It's also a thoughtful, healthy gift for friends and family who care about clean eating. Makhana has been enjoyed in India for centuries as a fasting food and everyday snack, and Zibbo brings you the same traditional goodness in modern, hygienic packaging.</p>
+                    <p>This is our most accessible pack — a great starter for first-time makhana buyers and a handy refill for loyal fans. Regular grade makhana, carefully sourced and roasted for consistent crunch and flavour.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients-list">
+                        <li>Makhana (Fox Nuts) — 100%</li>
+                    </ul>
+                    <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">Single ingredient. No oil, no salt, no preservatives, no additives. Just pure roasted makhana.</p>
+                </div>
+                <div class="product-page-section">
+                    <h2>Nutrition Facts <span style="font-weight:400; font-size:0.9rem; color:#777;">(per 100g)</span></h2>
+                    <table class="nutrition-table">
+                        <thead><tr><th>Nutrient</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td>Energy</td><td>347 kcal</td></tr>
+                            <tr><td>Protein</td><td>9.7g</td></tr>
+                            <tr><td>Total Fat</td><td>0.1g</td></tr>
+                            <tr><td>Carbohydrates</td><td>76.9g</td></tr>
+                            <tr><td>Dietary Fibre</td><td>14.7g</td></tr>
+                            <tr><td>Sodium</td><td>0mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="product-page-section">
+                    <h2>Health Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h3>Rich in Protein</h3>
+                            <p>With 9.7g of protein per 100g, makhana is a surprisingly good plant-based protein source — ideal for vegetarians and anyone looking to snack smarter.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>High in Fibre</h3>
+                            <p>14.7g of dietary fibre per 100g supports healthy digestion and keeps you feeling full longer, making it a satisfying snack between meals.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Zero Additives</h3>
+                            <p>No preservatives, no artificial colours, no added flavours. What you see is what you get — pure, roasted fox nuts and nothing else.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h3>Naturally Low in Fat</h3>
+                            <p>At just 0.1g of fat per 100g, makhana is one of the lowest-fat snacks available. A guilt-free alternative to chips, biscuits, and fried namkeen.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-page-section">
+                    <h2>How to Enjoy</h2>
+                    <div class="storage-info">
+                        <ul>
+                            <li>Eat straight from the pouch as a light, crunchy snack any time of day</li>
+                            <li>Roast with a teaspoon of ghee and a pinch of salt for a warm, traditional treat</li>
+                            <li>Add to trail mixes with nuts, seeds, and dried fruits for a nutritious energy boost</li>
+                            <li>Toss into curries and gravies (makhane ki sabzi) for a classic Indian dish</li>
+                            <li>Store in a cool, dry place. Reseal the zip-lock pouch after every use to maintain freshness</li>
+                        </ul>
                     </div>
                 </div>
             </div>
